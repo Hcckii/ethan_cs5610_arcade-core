@@ -1,6 +1,6 @@
 {
   "name": "@ethanhua/arcade-core",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "game logic for 2048",
   "keywords": [
     "2048",
